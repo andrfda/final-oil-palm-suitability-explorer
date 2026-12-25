@@ -108,16 +108,16 @@ Semua tabel hasil tersedia di `data/nomill/`.
 
 ## 8. Tim
 
-| Nama | NRP | Peran |
-|---|---|---|
-| M. Aditya Rahman | 5015231081 | A — Geospatial Data Engineer |
-| Agtilla Eka Ramadhani | 5015231025 | A — Geospatial Data Engineer |
-| Gerriscka Rivandani | 5015231029 | B — Spatial Criteria Analyst |
-| Dita Tya Amanda | 5015231026 | B — Spatial Criteria Analyst |
-| Ramdlan Hanafi | 5015231104 | C — Deep Learning Engineer |
-| Andre Pernanda Hutabarat | 5015231039 | C — Deep Learning Engineer |
-| A. Rifda Yuni Artika | 5015231046 | D — WebGIS dan pelaporan |
-| Indira Ariq Hutomo | 5015231174 | D — WebGIS dan pelaporan |
+| Nama | NRP |
+|---|---|
+| M. Aditya Rahman | 5015231081 |
+| Agtilla Eka Ramadhani | 5015231025 |
+| Gerriscka Rivandani | 5015231029 |
+| Dita Tya Amanda | 5015231026 |
+| Ramdlan Hanafi | 5015231104 |
+| Andre Pernanda Hutabarat | 5015231039 |
+| A. Rifda Yuni Artika | 5015231046 |
+| Indira Ariq Hutomo | 5015231174 |
 
 Dosen pengampu: Rivan Aji Wahyu Dyan Syafitri, S.PWK., M.Ars.
 
