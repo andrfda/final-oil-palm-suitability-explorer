@@ -4,7 +4,7 @@
 
 Tugas RAW mata kuliah Sistem Informasi Perencanaan Lanjut (SIPL), Departemen Perencanaan Wilayah dan Kota, Institut Teknologi Sepuluh Nopember, 2026.
 
-- **WebGIS:** https://andrfda.github.io/assist-oil-palm-suitability-explorer/
+- **WebGIS:** https://andrfda.github.io/final-oil-palm-suitability-explorer/
 - **Repository:** https://github.com/andrfda/assist-oil-palm-suitability-explorer
 - **Dataset:** seluruh raster yang digunakan tersedia di repository ini (daftar lengkap di [`data/README_data.md`](data/README_data.md))
 
