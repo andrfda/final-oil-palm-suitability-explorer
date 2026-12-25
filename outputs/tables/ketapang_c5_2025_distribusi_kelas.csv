@@ -1,0 +1,19 @@
+kode_kelas;jenis_tutupan_lahan;piksel;luas_ha;persen;label_Y_usulan
+3;Formasi hutan;9146739;823206.51;27.3365;0
+35;Sawit;6964955;626845.95;20.8159;1
+48;Tanaman tahunan;6346571;571191.39;18.9678;0
+11;Lahan basah;2970288;267325.92;8.8772;0
+76;Hutan rawa gambut;2641835;237765.15;7.8956;0
+25;Nonvegetasi lainnya;1547729;139295.61;4.6256;0
+21;Pertanian lainnya;1178375;106053.75;3.5218;0
+80;Kebun kayu (Timber Plantation);664510;59805.9;1.9860;0
+13;Tumbuhan non-hutan lainnya;613313;55198.17;1.8330;0
+40;Sawah;316658;28499.22;0.9464;0
+49;Karet;264621;23815.89;0.7909;0
+33;Sungai, danau, laut;253651;22828.59;0.7581;mask (pending)
+24;Permukiman;198090;17828.1;0.5920;0
+12;Savana;156258;14063.22;0.4670;0
+30;Lubang tambang;107336;9660.24;0.3208;0
+5;Mangrove;46504;4185.36;0.1390;0
+31;Tambak;40928;3683.52;0.1223;0
+9;Hutan tanaman (Forest Plantation);1395;125.55;0.0042;0

@@ -1,0 +1,39 @@
+{
+  "tanggal": "2026-12-08T07:47:09",
+  "JALAN_KELAS": [
+    "motorway",
+    "trunk",
+    "primary",
+    "secondary",
+    "tertiary",
+    "motorway_link",
+    "trunk_link",
+    "primary_link",
+    "secondary_link",
+    "tertiary_link"
+  ],
+  "SUNGAI_KELAS": [
+    "river"
+  ],
+  "PERMUKIMAN_KELAS": [
+    "village",
+    "town",
+    "city"
+  ],
+  "PKS_CUTOFF": 2025,
+  "TEKSTUR_RESAMPLING": "bilinear",
+  "BUFFER_JARAK_KM": 50,
+  "urutan_kanal": [
+    "X1",
+    "X2",
+    "X3",
+    "X4a",
+    "X4b",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9"
+  ],
+  "nodata": -9999.0
+}

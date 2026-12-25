@@ -1,0 +1,8 @@
+# File sistem
+desktop.ini
+Thumbs.db
+.DS_Store
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/

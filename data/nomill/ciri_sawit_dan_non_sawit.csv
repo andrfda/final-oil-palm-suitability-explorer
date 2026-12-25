@@ -1,0 +1,9 @@
+variabel,satuan,median_sawit,median_non_sawit
+elevation,m,23.87,46.29
+slope,%,1.64,4.03
+precipitation,mm/tahun,3162.98,3254.79
+soil_clay,%,41.28,42.27
+soil_sand,%,25.03,25.75
+distance_road,km,4.82,8.34
+distance_river,km,5.11,5.65
+distance_settlement,km,4.9,7.42

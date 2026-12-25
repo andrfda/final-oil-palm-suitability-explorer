@@ -1,0 +1,57 @@
+{
+  "nama": "Reference grid RAW SIPL — Kabupaten Ketapang",
+  "versi": "v1",
+  "tanggal": "2026-12-05",
+  "status": "usulan — menunggu persetujuan C (patch/blok) dan B (raster X)",
+  "crs": {
+    "nama": "WGS 84 / Kalimantan LAEA (114E, 0N)",
+    "proj4": "+proj=laea +lat_0=0 +lon_0=114 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs",
+    "wkt": "PROJCS[\"WGS 84 / Kalimantan LAEA (114E, 0N)\",GEOGCS[\"unknown\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Lambert_Azimuthal_Equal_Area\"],PARAMETER[\"latitude_of_center\",0],PARAMETER[\"longitude_of_center\",114],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+    "equal_area": true
+  },
+  "resolusi_m": [
+    30.0,
+    30.0
+  ],
+  "luas_piksel_ha": 0.09,
+  "width": 5690,
+  "height": 10118,
+  "transform": [
+    30.0,
+    0.0,
+    -466530.0,
+    0.0,
+    -30.0,
+    -35850.0
+  ],
+  "origin_kiri_atas": [
+    -466530.0,
+    -35850.0
+  ],
+  "bounds": {
+    "left": -466530.0,
+    "bottom": -339390.0,
+    "right": -295830.0,
+    "top": -35850.0
+  },
+  "posisi_di_grid_induk": {
+    "col_off": 4483,
+    "row_off": 17459,
+    "width": 5690,
+    "height": 10118,
+    "origin_x": -466530.0,
+    "origin_y": -35850.0
+  },
+  "aturan_piksel_dalam_batas": "pusat piksel (all_touched=False)",
+  "piksel_dalam_wilayah": 33459760,
+  "konvensi_untuk_anggota": {
+    "raster_X_B": "float32, nodata -9999, grid/transform/width/height identik dengan file ini",
+    "raster_Y_A": "uint8, 1=sawit, 0=non-sawit, nodata 255",
+    "resampling_X": "bilinear untuk kontinu (elevasi, curah hujan, jarak); nearest untuk kategorikal (tanah, gambut)",
+    "cek_kesesuaian": "rasterio: src.crs == ref.crs and src.transform == ref.transform and src.shape == ref.shape"
+  },
+  "file_terkait": [
+    "reference_grid.tif",
+    "ketapang_boundary_laea.gpkg"
+  ]
+}

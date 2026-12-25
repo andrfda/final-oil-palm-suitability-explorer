@@ -1,0 +1,23 @@
+/* Key Findings: tombol dan jendela interpretasi */
+.has-arti{cursor:pointer;transition:transform .2s ease-out}.has-arti:hover{transform:translateY(-2px)}
+.fi-btn{display:block;margin-top:14px;padding:0;border:0;background:none;cursor:pointer;font:inherit;font-size:.86rem;font-weight:700;color:#246757;text-align:left;text-decoration:underline;text-underline-offset:4px}
+.has-arti:hover .fi-btn{color:#17463b;text-decoration-thickness:2px}
+.fi-dialog{max-width:760px;width:calc(100% - 32px)}
+.fi-head{display:flex;justify-content:space-between;align-items:center;gap:16px}.fi-head h2{margin:0;font-size:clamp(1.2rem,2.4vw,1.55rem);letter-spacing:-.025em}
+.fi-body{padding:22px clamp(18px,3vw,34px) 30px}.fi-body h3{margin:0 0 5px;font-size:1.02rem}.fi-body p{margin:0;font-size:.97rem;line-height:1.7;color:#344a49}
+.fi-view:not(:empty){margin-bottom:24px;padding:20px 22px;border-radius:18px;background:#fff;box-shadow:var(--ui-inset)}
+.fi-view .chart-svg{width:100%;max-width:520px;height:auto;display:block;margin:auto}
+.fi-note{margin-top:20px;padding:18px 22px;border-radius:18px;background:#e3efe9}.fi-note .table-scroll{margin:14px 0;border-radius:12px;background:#f7faf8;padding:2px 8px}
+.fi-num{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center}.fi-num strong{font-size:clamp(1.9rem,5vw,2.6rem);letter-spacing:-.035em;line-height:1.1;color:#4b4168;white-space:nowrap}.fi-num p{font-size:.88rem;margin-top:11px;color:#4c605d}.fi-solo p{margin:0;font-size:1rem}
+.kf-scale{position:relative;height:16px;border-radius:8px;background:#e2dfd8}.kf-scale b{position:absolute;inset:0 auto 0 0;width:var(--v);border-radius:8px;background:#8b83a5}.kf-scale i{position:absolute;left:var(--b);top:-6px;bottom:-6px;width:4px;margin-left:-2px;border-radius:2px;background:#20363a;box-shadow:0 0 0 2px #fff}
+.kf-bars{list-style:none;margin:0;padding:0;display:grid;gap:13px}.kf-bars li{display:grid;grid-template-columns:70px minmax(0,1fr) 116px;gap:14px;align-items:center;font-size:.92rem}.kf-bars strong{text-align:right;white-space:nowrap}
+.kf-track{height:13px;border-radius:7px;background:#e2dfd8;overflow:hidden}.kf-track b{display:block;height:100%;border-radius:7px}
+.fi-hundred{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:30px;align-items:center}.fi-hundred svg{width:100%;height:auto;display:block}
+.kf-leg{list-style:none;margin:0;padding:0;display:grid;gap:15px}.kf-leg li{display:grid;grid-template-columns:16px 42px 1fr;gap:11px;align-items:center;font-size:.94rem;line-height:1.4}.kf-leg i{width:16px;height:36px;border-radius:5px}.kf-leg strong{font-size:1.6rem;letter-spacing:-.03em;text-align:right;line-height:1}.kf-leg small{display:block;color:#4c605d;font-size:.82rem}
+.fi-perm{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:16px;align-items:center;text-align:center;font-size:.88rem;color:#405452}.fi-perm strong{display:block;font-size:2rem;letter-spacing:-.035em;color:#4b4168;line-height:1.2}.fi-perm svg{width:100%;height:auto;display:block}.fi-perm span{display:block}
+.fi-legend{font-size:.9rem;justify-content:center;margin:0}.map-card .fi-legend{margin-top:14px;font-size:.84rem;justify-content:flex-start}
+.kf-table{width:100%;font-size:.88rem}
+@media(max-width:620px){.fi-num,.fi-hundred{grid-template-columns:1fr;gap:16px}.fi-perm{grid-template-columns:1fr}.fi-perm svg{max-width:230px;margin:auto}.fi-body{padding-bottom:22px}.kf-bars li{grid-template-columns:60px 1fr;gap:5px 10px}.kf-bars li .kf-track{grid-column:1/-1;grid-row:2}
+.kf-table,.kf-table tbody,.kf-table thead{display:block;min-width:0!important}.kf-table tr{display:grid;grid-template-columns:1.3fr 1fr 1fr;border-bottom:1px solid #dcdad3}.kf-table th,.kf-table td{border:0!important;padding:8px 5px}.kf-table thead th:last-child{display:none}.kf-table td:last-child{grid-column:1/-1;padding-top:0}}
+@media(prefers-reduced-motion:reduce){.has-arti,.has-arti:hover{transform:none;transition:none}}
+.fi-map{display:grid;grid-template-columns:1fr 1fr;gap:10px 24px;text-align:center;font-size:.88rem;color:#405452}.fi-map img{width:100%;height:270px;object-fit:contain}

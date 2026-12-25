@@ -1,0 +1,12 @@
+kode,file,satuan,sumber,resampling,nodata,grid_cocok,piksel_valid_%,min,maks,rerata,sd
+X1,elevation.tif,m dpl,FABDEM V1-2 (Hawker dkk. 2022),bilinear,-9999.0,True,100.0,-1.5,1595.4439697265625,84.99568176269531,137.80755615234375
+X2,slope.tif,%,"Turunan X1, Horn 3x3",-,-9999.0,True,100.0,0.0,559.0270385742188,10.420576095581056,15.015233039855955
+X3,precipitation.tif,mm/tahun,"CHIRPS v2.0, rerata 1995-2024",bilinear + isi NaN pesisir,-9999.0,True,100.0,2155.260498046875,3772.072998046875,3192.543212890625,177.12979125976562
+X4a,soil_clay.tif,%,"SoilGrids 2.0, 0-30 cm",bilinear,-9999.0,True,100.0,28.3479061126709,55.93429183959961,42.03706359863281,3.7234909534454346
+X4b,soil_sand.tif,%,"SoilGrids 2.0, 0-30 cm",bilinear,-9999.0,True,100.0,12.346479415893556,39.91088485717773,25.770978927612305,3.8454086780548096
+X5,peatland.tif,kelas 0-4,CIFOR Peat Depth V2 (Gumbricht dkk. 2017),nearest,-9999.0,True,100.0,0.0,4.0,0.3925304710865021,1.141389012336731
+X6,distance_road.tif,km,OSM jalan utama (trunk-tertiary),EDT (rasterisasi garis),-9999.0,True,100.0,0.0,42.86137771606445,9.352496147155762,7.870789527893066
+X7,distance_river.tif,km,OSM waterway=river,EDT (rasterisasi garis),-9999.0,True,100.0,0.0,22.81302261352539,6.42010498046875,4.746677875518799
+X8,distance_settlement.tif,km,OSM place village/town/city,KD-tree (jarak titik eksak),-9999.0,True,100.0,0.0009335002396255,28.82540702819824,7.90715217590332,5.3560967445373535
+X9,distance_mill.tif,km,"Benedict dkk. (data nasional), aktif <= 2025",KD-tree (jarak titik eksak),-9999.0,True,100.0,0.0025832522660493,64.9931869506836,20.22650146484375,14.732359886169434
+X3b,dry_months.tif,bulan/tahun,"CHIRPS v2.0, bulan <100 mm",bilinear + isi NaN pesisir,-9999.0,True,100.0,0.5003188252449036,2.536417007446289,1.0523498058319092,0.2222886532545089

@@ -1,0 +1,4 @@
+komponen;piksel_valid;luas_ha;versi;tanggal
+wilayah_studi (A.3.23);33459760;3011378.4;"v1 (wilayah + Y; belum termasuk X dari B)";2026-12-05
+target_valid: darat & data ada (A.3.24–A.3.25);33206105;2988549.45;"v1 (wilayah + Y; belum termasuk X dari B)";2026-12-05
+MASK FINAL;33206105;2988549.45;"v1 (wilayah + Y; belum termasuk X dari B)";2026-12-05

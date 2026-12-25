@@ -1,2 +1,12 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Dataset disimpan apa adanya supaya checksum SHA-256 tetap sama
+data/01_raw/** -text
+data/02_interim/** -text
+data/03_processed/** -text
+data/04_received/** -text
+outputs/rasters/** -text
+*.tif binary
+*.gpkg binary
+*.webp binary

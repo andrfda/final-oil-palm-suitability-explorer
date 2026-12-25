@@ -1,0 +1,95 @@
+# =====================================================================
+# Konfigurasi proyek RAW SIPL — CNN Kesesuaian Lahan Sawit (Peran A)
+# Terakhir diperbarui: 2026-12-05 (malam)
+# Status: "final" = sudah disepakati | "usulan" = menunggu persetujuan B/C
+# =====================================================================
+
+project:
+  name: SIPL_Oil_Palm_CNN
+  role: A — Geospatial Data Engineer
+  root: '.'   # root repo (semula D:\project\SIPL_Oil_Palm_CNN)
+  deadline_internal: 2026-12-15
+
+study_area:
+  name: Kabupaten Ketapang
+  province: Kalimantan Barat
+  code_big: "61.04"
+  boundary_source: BIG batas administrasi 2026 (METADATA TASWIL5000020260612KABKOTA)
+  boundary_file: data/01_raw/boundaries/ketapang_big2026_kabupaten_4326.gpkg
+  boundary_crs: EPSG:4326
+  polygon_parts: 70
+  kecamatan:
+    source: BIG BATAS_KECAMATAN_AR edisi Juni 2026 (METADATA TASWIL1000020260612KECAMATAN_AR)
+    service: https://geoservices.big.go.id/rbi/rest/services/BATASWILAYAH/BATAS_KECAMATAN_AR/MapServer/0
+    query: "KDPKAB='61.04'"
+    raw_file: data/01_raw/boundaries/ketapang_big2026_kecamatan_4326.geojson
+    count: 20
+    key_field: KDCPUM
+    note: LUASWH berlabel HA tetapi bernilai km²; jangan dipakai sebagai hektare
+  status: final # keputusan internal kelompok, 2026-12-05
+
+landcover:
+  source: MapBiomas Indonesia (penamaan lokal "Koleksi 5")
+  asset_id_gee: belum terverifikasi # tercatat di dokumentasi sumber
+  target_year: 2025
+  external_dir: 'EXTERNAL/MapBiomas_Koleksi5_GridAsli/02_Kalimantan_LAEA_30m'   # data mentah MapBiomas tidak disertakan; lihat data/README_data.md
+  target_file: mapbiomas_c5_2025_LAEA_30m.tif
+  legend_file: 'EXTERNAL/MapBiomas_Koleksi5_GridAsli/03_Dokumentasi/Legenda_tutupan_lahan.csv'
+  dtype: int16
+  nodata: -9999
+  padding_value: 0 # hanya ada di versi clean_1px; bukan kelas tutupan lahan
+
+target_y:
+  positive_class:
+    code: 35
+    name: Sawit
+    verified: true # dari Legenda_tutupan_lahan.csv
+  encoding:
+    oil_palm: 1
+    non_oil_palm: 0
+    invalid: 255
+  water_code_33_to_mask: true # dasar: dokumen rencana kelompok A.3.11 (P-001 ditutup)
+
+crs:
+  name: WGS 84 / Kalimantan LAEA (114E, 0N)
+  proj4: "+proj=laea +lat_0=0 +lon_0=114 +x_0=0 +y_0=0 +datum=WGS84 +units=m +no_defs"
+  equal_area: true
+  status: usulan # perlu disepakati dengan C
+
+reference_grid:
+  resolution_m: 30
+  pixel_area_ha: 0.09
+  parent_grid:
+    origin_x: -601020.0
+    origin_y: 487920.0
+    width: 38720
+    height: 34497
+  ketapang_window: # crop dari grid induk, tanpa resampling
+    col_off: 4483
+    row_off: 17459
+    width: 5690
+    height: 10118
+    origin_x: -466530.0
+    origin_y: -35850.0
+  pixels_in_study_area: 33459760
+  status: v1 dibuat — usulan, menunggu persetujuan B dan C
+
+spatial_split:
+  ratio_train_val_test: [0.70, 0.15, 0.15] # per jumlah blok, per strata
+  block_px: 320 # 9,6 km
+  buffer_px: 16 # = ½ patch 32 px; ubah bila patch C lebih besar
+  min_valid_frac: 0.25
+  strata_oil_palm_frac: [0.0, 0.01, 0.10, 0.30, 1.0]
+  seed: 42
+  status: usulan — menunggu konfirmasi ukuran patch dari C
+
+outputs:
+  boundary_laea: data/03_processed/reference_grid/ketapang_boundary_laea.gpkg
+  kecamatan_laea: data/03_processed/reference_grid/ketapang_kecamatan_laea.gpkg
+  reference_grid: data/03_processed/reference_grid/reference_grid.tif
+  grid_spec: data/03_processed/reference_grid/grid_specification.json
+  target_y: data/03_processed/target/target_oil_palm.tif
+  valid_mask: data/03_processed/mask/valid_data_mask.tif # v1
+  split_raster: data/03_processed/splits/spatial_split.tif
+  split_blocks: data/03_processed/splits/spatial_blocks.gpkg
+  csv_format: "sep=';', decimal='.'"

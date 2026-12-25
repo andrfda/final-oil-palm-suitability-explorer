@@ -1,0 +1,7 @@
+{
+  "west": 109.35,
+  "south": -3.55,
+  "east": 111.8,
+  "north": 0.15,
+  "source": "ketapang_big2026_kabupaten_4326.gpkg + buffer 50 km"
+}
